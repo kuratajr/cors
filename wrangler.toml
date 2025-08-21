@@ -1,0 +1,7 @@
+name = "cors"
+main = "src/index.ts"
+compatibility_date = "2022-11-24"
+
+kv_namespaces = [
+    { binding = "ANALYTICS", id = "cca99a2e6f6b4a10b4a6b5a999653961", preview_id = "4daadfc8c22742acab5fb924892f76a9" },
+]
